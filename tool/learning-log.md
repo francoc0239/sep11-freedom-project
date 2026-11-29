@@ -304,7 +304,57 @@ const game = new Phaser.Game(backGround) // name of our background is backGround
 
 
 ### LL3 11/24/26
-*  
+*  How do i add keys?
+    * you can use. 
+
+```js
+create{
+this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
+}
+```
+* what its doing is that its creating a input where someone clicked A. Then it assignes it to `this.keyA`
+    * the we can use it with an if statement 
+        * example 
+    ```js
+    update(){
+        if(this.keyW.isDown){
+            this.yourSpriteName.y -= 15
+        }
+    }
+    ```
+    * what this is doing is that its saying, "if the W key is down, then the sprite moves 15" 
+* you can add more thne one key at a time by using a string 
+    * here an example 
+    ```js
+    this.keys = this.input.keyboard.addKeys('P,H,A,S,E,R');
+    ```
+    * this allows you to add the keys P,H,A,S,E,R
+    *  now you can do the same `if()` statements and give the keys different outputs
+        * one way i could use it is to make the character move here is example code i made 
+
+        ```js
+        create(){
+            this.keys = this.input.keyboard.addKeys('W,A,S,D')
+        }
+        update(){
+            if(this.keys.W.isDown){
+                this.yourSpriteName.y += -15
+            }
+            if(this.keys.A.isDown){
+                this.yourSpriteName.x +=-15
+            }
+            if(this.keys.S.isDown){
+                this.yourSpriteName.y += 15
+            }
+            if(this.keys.D.isDown){
+                this.yourSpriteName.x += 15
+            }
+        }
+
+        ```
+        * this will allow your sprite to move because now you have keys that move it around. When you press W, it will go closer to 0 which is going up. the same logic can apply to the other keys. 
+        * this will be very important when it comes to making the game
+
 
 * you can rotate an object based on radians and angles and around the sprites origin point
     * you want to refence your spirte name and do `yourSpriteName.angle = 45` 
@@ -315,7 +365,16 @@ const game = new Phaser.Game(backGround) // name of our background is backGround
     * you can also get a origin 
         * `yourSpriteName.setOrigin(0)`
     * you can also make it so that your character spins more then once by using `update()`
-        * 
+        * `update(){this.yourSpriteName.angle += 1}`
+            * what this code is doing is that its adding one to the angle which always changes because you always have + 1 to the angle
+        * `this.yourSpriteName.angle -= 1` 
+            * this allows it to go counter clockwise
+* One question I have is how can i create animation?
+    * this is the next thing im going to try 
+
+[Here is the website I used](https://phaser.io/oss/examples/v4.1.0/input/keyboard/view/add-key)
+
+[Here is the video I used](https://youtu.be/PeQn9CmVIgM?is=IBaJ6hRbsTtz92tq)
 
 <!--
 * Links you used today (websites, videos, etc)
