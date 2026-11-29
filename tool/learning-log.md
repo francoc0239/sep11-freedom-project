@@ -330,7 +330,7 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
     ```
     * this allows you to add the keys P,H,A,S,E,R
     *  now you can do the same `if()` statements and give the keys different outputs
-        * one way i could use it is to make the character move here is example code i made 
+        * one way i could use it is to make the character move here is example code I made 
 
         ```js
         create(){
@@ -369,8 +369,11 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
             * what this code is doing is that its adding one to the angle which always changes because you always have + 1 to the angle
         * `this.yourSpriteName.angle -= 1` 
             * this allows it to go counter clockwise
-* One question I have is how can i create animation?
+    * all of this will be important when I want animation 
+
+* One question I have is how can I create the animation?
     * this is the next thing im going to try 
+
 
 [Here is the website I used](https://phaser.io/oss/examples/v4.1.0/input/keyboard/view/add-key)
 
