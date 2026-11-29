@@ -301,6 +301,22 @@ const game = new Phaser.Game(backGround) // name of our background is backGround
 * Next thing im going to try it trying to learn how to make the images or characters move when i want to move it
 
 [Here](https://youtu.be/PeQn9CmVIgM?is=IBaJ6hRbsTtz92tq) is the video I used to learn today. 
+
+
+### LL3 11/24/26
+*  
+
+* you can rotate an object based on radians and angles and around the sprites origin point
+    * you want to refence your spirte name and do `yourSpriteName.angle = 45` 
+        * now its going to be 45 degrees 
+    * you can you radians by refencing sprite again.
+        * `yourSpriteName.rotation = Math.PI /4`
+            * because a circle is 360 degrees, we divide it by 4 to get 90  degrees
+    * you can also get a origin 
+        * `yourSpriteName.setOrigin(0)`
+    * you can also make it so that your character spins more then once by using `update()`
+        * 
+
 <!--
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
