@@ -371,13 +371,61 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
             * this allows it to go counter clockwise
     * all of this will be important when I want animation 
 
-* One question I have is how can I create the animation?
+* One question I have is how can I use a camera?
     * this is the next thing im going to try 
 
 
 [Here is the website I used](https://phaser.io/oss/examples/v4.1.0/input/keyboard/view/add-key)
 
 [Here is the video I used](https://youtu.be/PeQn9CmVIgM?is=IBaJ6hRbsTtz92tq)
+## 12/05/26
+* I want my project or background to follow my sprite where it goes. 
+    * first you make a camera that is adjected to your image or how big your game will look. 
+        * here is exampe code. 
+        ```js
+        this.cameras.main.setBounds(0, 0, 1920 * 2, 1080 * 2);
+        ```
+        * this allows your camera to on the size of your image 
+        * now you need a sprite or character you want your camera to follow.
+            * in order to actually make the camera follow the sprite you need to declare that your camera is actually following the sprite by using `startFollow` here is an example 
+            ```js
+            this.cameras.main.startFollow(this.player, true);
+            ```
+            * what this code is saying is that the camera name is `this.camera.main` and were telling it to start to follow `this.player` and made it always true. 
+* Another thing i wanted to add is maybe effects to the camera to make it harder if the person wants hard. 
+    * in order to add effects you need to name them first. 
+      ```js 
+      this.fadeCamera = this.cameras.add(405, 5, 390, 290);
+      ``
+    * this code is telling that `this.cameras.add(x,y,x,y,)`  is now called `this.fadeCamera`
+    * now we actually need to give it the affect now. there are different effects you can add 
+        * here are the code for the effects 
+          ```js 
+          this.fadeCamera.fade(2000);
+          ```
+            * fades for 2000 ms (2 seconds)
+          ```js
+          this.flashCamera.flash(1000);
+          ```
+            * this falshs the camera for 1 second duration
+          ```js
+          this.shakeCamera.shake(1000, 0.025);
+          ```
+            * this shakes the camera for 1000ms and it skaes once every 0.025ms
+        * you can use if and loops if you want it to contuine for a specific amount of time
+*  How do i make my sprite transparent? 
+    * you need to make your sprite into an alpha in order to make it transparent 
+        * what i mean by that is to assign it as alpha
+        * here is an example 
+          ```js
+          const player = this.add.sprite(400, 300, 'bunny');
+
+          player.alpha = 0.5;
+
+          ```
+          *  this makes it so that the player is half the transparency it was before. 
+          
+[Here is webstie I used](https://phaser.io/oss/examples/v4.1.0/)
 
 <!--
 * Links you used today (websites, videos, etc)
