@@ -424,8 +424,43 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
 
           ```
           *  this makes it so that the player is half the transparency it was before. 
-          
+* you can add physics in your scene
+    * you have to add this to your actual game. In the beginning where I learned how to make a background
+    * you can add gravity which i will need in my project. 
+        * example
+           ```js
+           var speedDown = 300;
+           physics:{
+            default:"arcade",
+           arcade:{
+            gravity:{y:speedDown}
+            debug:true
+            }
+           },
+           ```
+           * what this code is saying is that were using the arcade physics that they have and we make the garvity 300. We use y because y is up and down so we use Y. Then we made it true and allows it to actually show
+           
+        * this is how you use physics but instead of gravity, you can use any physics phaser has
+* how do i make a timer? 
+    * we put all of this code in the constructor function of our scene
+        * `this.timedEvent`
+            * `this.timedEvent= this.time.delayedCall(3000,this.gameOver,[],this`
+                * this allowes a delay in the timer and we coded it to call gameOver function 
+        * `this.remainingTime`
+            * allows us to use the block to see how much time is left in order to finsih the game
+    * we put this code in the update
+        * `this.remainingTime=this.timedEvent.getRemainingSeconds()`
+            * this will give us the time remaining in seconfs until it rns out and then the gameOver function is used. 
+        * `this.textTime.setText('Remaining Time: $(Math.round(this.remainingTime).toString()))`
+    * this is what is triggured when our timer is over 
+        * `gameOver(){console.log("Game over")//or whatever you want}`
+            * this is because we said that when the time is over, it triggired gameOver. we can use this if the person doesnt finish the game in time
+* one question i have is how can i add music to make it good on the ear?
+
+
 [Here is webstie I used](https://phaser.io/oss/examples/v4.1.0/)
+
+[Here is the video I used](https://youtu.be/0qtg-9M3peI?is=KTb4PH6glC36fwyK)
 
 <!--
 * Links you used today (websites, videos, etc)
