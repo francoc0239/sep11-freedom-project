@@ -494,7 +494,20 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
   this.emitter.startFollow(this.playerName, this.playerName.width/2, this.playerName.height/2,true); //now it follows and is half the height of the object
 
   ```
-  
+* in order to make a ending screen game you have to make a function and make it so that if the person dies or they win, it pauses the game and it destroys the game. Here is example code
+```js
+gameOver(){
+this.sys.game.destory(true)
+if(this.point >=10){console.log("WINN")}else if{console.log("LOSE")
+}
+
+```
+* you need something to set off the game over which we did before. 
+* one question I still have is how can I actually make characters?
+* I plan to make characters or a background next time
+* I also want to know how do I make a path for the monster to follow?
+
+[Here is the video I used](https://youtu.be/0qtg-9M3peI?is=KTb4PH6glC36fwyK)
 
 <!--
 * Links you used today (websites, videos, etc)
