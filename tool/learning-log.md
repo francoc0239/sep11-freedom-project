@@ -489,7 +489,11 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
   }
 
   ```
-  * how
+  * in order to make the effect follow the image or thing while its moving you have to use `.startFollow()` here is the full code
+  ```js
+  this.emitter.startFollow(this.playerName, this.playerName.width/2, this.playerName.height/2,true); //now it follows and is half the height of the object
+
+  ```
   
 
 <!--
