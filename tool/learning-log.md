@@ -1,6 +1,6 @@
 # Tool Learning Log
 
-## Tool: **Babylon**
+## Tool: **Phaser**
 
 ## Project: **Shrilie party**
 
@@ -466,14 +466,14 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
 
 * How can I add music?
     * Its very simple. you can add your music by just loading it in like your images.
-          * `this.load.audio("mySound", yourlink)`
-              * you put this in your `preload()`
-          * in order to actually use it you have to create a new name for the music and connect it to the music
-              * Example: `this.myMusic =  this.sound.add("mySound")`
+        * `this.load.audio("mySound", yourlink)`
+            * you put this in your `preload()`
+              * in order to actually use it you have to create a new name for the music and connect it to the music
+                  * Example: `this.myMusic =  this.sound.add("mySound")`
                   * now in order to actually make it sound you have to do `.play`
                       * example: `this.myMusic.play()`
-          * if you want to pause it you have to use `.stop`
-              * example: `this.myMusic.stop()`
+                  * if you want to pause it you have to use `.stop`
+                      * example: `this.myMusic.stop()`
 * How do I add particles to my element when something happens?
       * first you have to load the image of the particle you want to use just like any other image
           * now you have to make an emitter 
