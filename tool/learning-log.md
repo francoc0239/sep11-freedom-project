@@ -484,7 +484,7 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
       speed:100, //(your verticle accerelation)
       gravityY:speedDown-200,
       scale:0.04,
-      duration: 100,
+      duration: 100,// how long until it stops
       emitting:false // in order to make it stop
   }
 
