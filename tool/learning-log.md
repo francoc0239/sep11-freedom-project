@@ -475,10 +475,10 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
                   * if you want to pause it you have to use `.stop`
                       * example: `this.myMusic.stop()`
 * How do I add particles to my element when something happens?
-      * first you have to load the image of the particle you want to use just like any other image
-          * now you have to make an emitter
-              * you add it to your `create()` and you put this
-                  * Example:
+  * first you have to load the image of the particle you want to use just like any other image
+    * now you have to make an emitter
+      * you add it to your `create()` and you put this
+        * Example:
   ```js
   this.emitter=this.add.particles(0,0,"theName",{
       speed:100, //(your verticle accerelation)
