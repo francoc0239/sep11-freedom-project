@@ -486,7 +486,7 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
       scale:0.04,
       duration: 100,// how long until it stops
       emitting:false // in order to make it stop
-  }
+  })
 
   ```
   * in order to make the effect follow the image or thing while its moving you have to use `.startFollow()` here is the full code
@@ -498,7 +498,7 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
 ```js
 gameOver(){
 this.sys.game.destory(true)
-if(this.point >=10){console.log("WINN")}else if{console.log("LOSE")
+if(this.point >=10){console.log("WINN")}else if{console.log("LOSE")}
 }
 
 ```
