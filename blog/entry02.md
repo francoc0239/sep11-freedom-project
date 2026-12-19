@@ -37,7 +37,7 @@ This is how we create the elements that are the most important part of my projec
 
 
 ## Engineering Design Process
-Currently for my Engineering Design Process I am on part "Brainstorm possible solutions". This is because now that I have done my research, I can now use what I learned and start to make a prototype and create new characters and ideas for my game. I can now start a foundation to work on. I will need time for this becuse I still dont know how I want the background or anything to look like. So that is why I am planning to do this over winter break to give myself more time to learn more as I go on. I also need to spend time on the music because I am still not sure what to use. 
+Currently for my Engineering Design Process I am on part "Brainstorm possible solutions". This is because now that I have done my research, I can now use what I learned and start to make a prototype and create new characters and ideas for my game. I can now start a foundation to work on. I will need time for this becuse I still don't know how I want the background or anything to look like. So that is why I am planning to do this over winter break to give myself more time to learn more as I go on. I also need to spend time on the music because I am still not sure what to use. 
 
 
 ## Skills
