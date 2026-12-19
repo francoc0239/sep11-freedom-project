@@ -1,6 +1,6 @@
 # Tool Learning Log
 
-## Tool: **Babylon**
+## Tool: **Phaser**
 
 ## Project: **Shrilie party**
 
@@ -462,8 +462,52 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
 [Here is webstie I used](https://phaser.io/oss/examples/v4.1.0/)
 
 [Here is the video I used](https://youtu.be/0qtg-9M3peI?is=KTb4PH6glC36fwyK)
-## 12/7/26
-* 
+
+## 12/13/26
+* How can I add music?
+    * Its very simple. you can add your music by just loading it in like your images.
+        * `this.load.audio("mySound", yourlink)`
+            * you put this in your `preload()`
+              * in order to actually use it you have to create a new name for the music and connect it to the music
+                  * Example: `this.myMusic =  this.sound.add("mySound")`
+                  * now in order to actually make it sound you have to do `.play`
+                      * example: `this.myMusic.play()`
+                  * if you want to pause it you have to use `.stop`
+                      * example: `this.myMusic.stop()`
+* How do I add particles to my element when something happens?
+  * first you have to load the image of the particle you want to use just like any other image
+    * now you have to make an emitter
+      * you add it to your `create()` and you put this
+        * Example:
+  ```js
+  this.emitter=this.add.particles(0,0,"theName",{
+      speed:100, //(your verticle accerelation)
+      gravityY:speedDown-200,
+      scale:0.04,
+      duration: 100,// how long until it stops
+      emitting:false // in order to make it stop
+  }
+
+  ```
+  * in order to make the effect follow the image or thing while its moving you have to use `.startFollow()` here is the full code
+  ```js
+  this.emitter.startFollow(this.playerName, this.playerName.width/2, this.playerName.height/2,true); //now it follows and is half the height of the object
+
+  ```
+* in order to make a ending screen game you have to make a function and make it so that if the person dies or they win, it pauses the game and it destroys the game. Here is example code
+```js
+gameOver(){
+this.sys.game.destory(true)
+if(this.point >=10){console.log("WINN")}else if{console.log("LOSE")
+}
+
+```
+* you need something to set off the game over which we did before. 
+* one question I still have is how can I actually make characters?
+* I plan to make characters or a background next time
+* I also want to know how do I make a path for the monster to follow?
+
+[Here is the video I used](https://youtu.be/0qtg-9M3peI?is=KTb4PH6glC36fwyK)
 
 <!--
 * Links you used today (websites, videos, etc)
