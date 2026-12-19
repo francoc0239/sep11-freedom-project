@@ -378,6 +378,7 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
 [Here is the website I used](https://phaser.io/oss/examples/v4.1.0/input/keyboard/view/add-key)
 
 [Here is the video I used](https://youtu.be/PeQn9CmVIgM?is=IBaJ6hRbsTtz92tq)
+
 ## 12/05/26
 * I want my project or background to follow my sprite where it goes. 
     * first you make a camera that is adjected to your image or how big your game will look. 
@@ -461,6 +462,8 @@ this.keyW = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.W);
 [Here is webstie I used](https://phaser.io/oss/examples/v4.1.0/)
 
 [Here is the video I used](https://youtu.be/0qtg-9M3peI?is=KTb4PH6glC36fwyK)
+## 12/7/26
+* 
 
 <!--
 * Links you used today (websites, videos, etc)
